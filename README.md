@@ -1,43 +1,58 @@
-# 👋 Olá, eu sou o Junio
+<div align="center">
 
-**Desenvolvedor Web | Front-End + Java** 🚀
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Junio%20Dias%20Gianelli&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Web%20%7C%20Front-End%20%2B%20Java&descAlignY=58&descSize=18" alt="Banner" />
+
+# Olá, eu sou o Junio 👋
+
+**Desenvolvedor Web | Front-End + Java**
+
 Crio interfaces modernas e responsivas e estou evoluindo pro back-end com Java e Spring Boot.
 
 📍 Brasília - DF
 
-🔗 [Portfólio](https://portfolio-ten-steel-88.vercel.app/) • [LinkedIn](https://www.linkedin.com/in/junio-dias-gianelli-60b80524a/) • [WhatsApp](https://wa.me/556195626311)
+</div>
 
 ---
 
 ## 🚀 Sobre mim
 
-Transformo ideias em projetos profissionais, com foco em performance, experiência do usuário e código limpo. Codo do zero com HTML, CSS e JavaScript, e no back-end construo APIs REST com Java e Spring Boot.
+<table>
+<tr>
+<td valign="top">
+
+Transformo ideias em projetos profissionais, com foco em performance, experiência do usuário e código limpo. Codo do zero com **HTML, CSS e JavaScript**, e no back-end construo **APIs REST com Java e Spring Boot**.
 
 - 🎯 **Foco atual:** landing pages e sites institucionais + evolução como dev back-end
 - 🧠 **Estudando:** Java, Spring Boot, React e fundamentos de UI/UX
 - 🎓 **Formação:** Bootcamp Itaú - Java com Inteligência Artificial (DIO, 45h) ✅
 - 💼 **Aberto a:** vagas de desenvolvedor (front-end ou back-end) e projetos freelance
 
+</td>
+<td align="center" width="220">
+
+<img src="https://github.com/juslli.png?size=200" width="180" alt="Junio" />
+
+</td>
+</tr>
+</table>
+
 ---
 
-## 🛠️ Tecnologias
+## 🤝 Conecte-se
 
-**Front-end**
+<p align="center">
+  <a href="https://portfolio-ten-steel-88.vercel.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-1f6feb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+  <a href="https://www.linkedin.com/in/junio-dias-gianelli-60b80524a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://wa.me/556195626311"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+</p>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+---
 
-**Back-end**
+## 💻 Tech Stack
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-
-**Ferramentas**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,spring,git,github,vscode&theme=dark" alt="Tech Stack" />
+</p>
 
 ---
 
@@ -71,20 +86,4 @@ Aplicação que busca perfis do GitHub em tempo real consumindo a API pública d
 Conversor de moedas com cotações em tempo real via API de câmbio.
 `HTML` `CSS` `JavaScript` `API`
 
-> Veja todos os projetos no [meu GitHub](https://github.com/juslli?tab=repositories)
-
----
-
-## 📊 Estatísticas
-
-![Stats](https://github-readme-stats.vercel.app/api?username=juslli&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=juslli&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 📫 Vamos conversar
-
-Aberto a oportunidades como dev e a projetos freelance (landing pages e sites modernos).
-
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/556195626311)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/junio-dias-gianelli-60b80524a/)
+> Veja todos os projetos no [meu GitHub](https://github.
